@@ -1,0 +1,15 @@
+D:\COURSE\Course__Assignments\OOPAssignment03\bin\Debug\net10.0\OOPAssignment03.exe
+D:\COURSE\Course__Assignments\OOPAssignment03\bin\Debug\net10.0\OOPAssignment03.deps.json
+D:\COURSE\Course__Assignments\OOPAssignment03\bin\Debug\net10.0\OOPAssignment03.runtimeconfig.json
+D:\COURSE\Course__Assignments\OOPAssignment03\bin\Debug\net10.0\OOPAssignment03.dll
+D:\COURSE\Course__Assignments\OOPAssignment03\bin\Debug\net10.0\OOPAssignment03.pdb
+D:\COURSE\Course__Assignments\OOPAssignment03\obj\Debug\net10.0\OOPAssignment03.GeneratedMSBuildEditorConfig.editorconfig
+D:\COURSE\Course__Assignments\OOPAssignment03\obj\Debug\net10.0\OOPAssignment03.AssemblyInfoInputs.cache
+D:\COURSE\Course__Assignments\OOPAssignment03\obj\Debug\net10.0\OOPAssignment03.AssemblyInfo.cs
+D:\COURSE\Course__Assignments\OOPAssignment03\obj\Debug\net10.0\OOPAssignment03.csproj.CoreCompileInputs.cache
+D:\COURSE\Course__Assignments\OOPAssignment03\obj\Debug\net10.0\OOPAssignment03.dll
+D:\COURSE\Course__Assignments\OOPAssignment03\obj\Debug\net10.0\refint\OOPAssignment03.dll
+D:\COURSE\Course__Assignments\OOPAssignment03\obj\Debug\net10.0\OOPAssignment03.pdb
+D:\COURSE\Course__Assignments\OOPAssignment03\obj\Debug\net10.0\OOPAssignment03.genruntimeconfig.cache
+D:\COURSE\Course__Assignments\OOPAssignment03\obj\Debug\net10.0\ref\OOPAssignment03.dll
+D:\COURSE\Course__Assignments\OOPAssignment03\obj\Debug\net10.0\OOPAssig.47F97EB1.Up2Date
